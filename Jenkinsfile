@@ -13,7 +13,7 @@ pipeline {
         stage('Build & Execute Script') {
             steps {
                 echo 'Running first.py...'
-                sh 'python3 first.py'
+               sh 'python3 test.py'
             }
         }
 
