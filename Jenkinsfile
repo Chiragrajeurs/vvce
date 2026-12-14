@@ -1,3 +1,4 @@
+
 pipeline {
     agent any
 
@@ -12,14 +13,14 @@ pipeline {
         stage('Build & Execute Script') {
             steps {
                 echo 'Running first.py...'
-                bat 'python first.py'
+                sh 'python3 first.py'
             }
         }
 
         stage('Code Stability Check') {
             steps {
                 echo 'Verifying pipeline execution...'
-                bat 'echo "Python script executed successfully!"'
+                sh 'echo "Python script executed successfully!"'
             }
         }
     }
